@@ -3,7 +3,7 @@ import numpy as np
 from pathlib import Path
 
 # Project directory
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parent.parent
 
 # File paths
 NAV_FILE = BASE_DIR / "data" / "processed" / "nav_history_cleaned.csv"
